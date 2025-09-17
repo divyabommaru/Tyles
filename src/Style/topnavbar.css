@@ -1,0 +1,155 @@
+
+
+.topbar-left a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.topbar-left a:hover {
+  color: #e63946;
+}
+
+.topbar-right {
+  margin-left: 1200px;
+    display: flex;
+  gap: 15px;
+}
+
+.topbar-right a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.topbar-right a:hover {
+  color: #e63946;
+}
+
+
+
+.navbar {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 12px 40px;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: red;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  justify-content: center; 
+}
+
+.nav-item {
+  position: relative;
+  padding: 12px 18px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-item a:hover {
+  color: red;
+}
+
+.mega-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 80%;                
+  transform: translateX(-50%);
+  background: #fff;
+  width: 700px;
+  max-width: 90vw;          
+  padding: 20px;
+  display: none;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  border: 1px solid #ddd;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.nav-item:hover .mega-dropdown {
+  display: grid;
+}
+
+.dropdown-column h4 {
+  font-size: 14px;
+  color: red;
+  margin-bottom: 8px;
+}
+
+.dropdown-column a {
+  display: block;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+
+.dropdown-column a:hover {
+  color: black;
+  font-weight: bold;
+}
+
+.cart {
+  position: relative;
+  font-size: 15px;
+  cursor: pointer;
+  color: #333;
+}
+
+.cart span {
+  margin-right: 5px;
+}
+
+.cart:hover {
+  color: red;
+}
+
+.cart-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+.cart:hover .cart-dropdown {
+  display: block;
+}
+
+.cart-dropdown a {
+  display: block;
+  padding: 8px 12px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.cart-dropdown a:hover {
+  background-color: #f2f2f2;
+  color: red;
+}

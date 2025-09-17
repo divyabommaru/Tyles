@@ -1,0 +1,129 @@
+.cart-page {
+  padding: 30px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
+/* ✅ Responsive Fixes for Cart Page */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .cart-page {
+    padding: 20px;
+  }
+
+  .cart-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .cart-summary {
+    font-size: 16px;
+  }
+}
+
+/* Mobiles - Horizontal Scroll */
+@media (max-width: 768px) {
+  .cart-page {
+    padding: 15px;
+    overflow-x: auto;
+  }
+
+  /* Make cart items inline & scrollable */
+  .cart-page > div {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+  }
+
+  .cart-item {
+    flex: 0 0 250px; /* fixed width for each item */
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    background: #fff;
+  }
+
+  .cart-item img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .cart-item h4 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .cart-item p {
+    font-size: 13px;
+  }
+
+  .cart-item button {
+    margin-top: auto;
+    align-self: flex-end;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .cart-summary {
+    font-size: 15px;
+    text-align: right;
+    margin-top: 15px;
+  }
+
+  /* Hide scrollbar (optional) */
+  .cart-page > div::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .cart-page {
+    padding: 10px;
+  }
+
+  .cart-item {
+    flex: 0 0 200px;
+  }
+
+  .cart-item h4 {
+    font-size: 13px;
+  }
+
+  .cart-item p {
+    font-size: 12px;
+  }
+
+  .cart-item button {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .cart-summary {
+    font-size: 14px;
+  }
+}

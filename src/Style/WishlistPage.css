@@ -1,0 +1,143 @@
+.wishlist-page {
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.wishlist-page h2 {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 24px;
+}
+
+.wishlist-page ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  gap: 15px;
+}
+
+.wishlist-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.wishlist-item span {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+.wishlist-item button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.wishlist-item button:hover {
+  background: #e64a19;
+}
+
+/* ✅ Responsive */
+.wishlist-page {
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.wishlist-page h2 {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 24px;
+  text-align: center; /* ✅ Center title on all devices */
+}
+
+.wishlist-page ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+  gap: 15px;
+  flex-wrap: wrap; /* ✅ allows wrapping on smaller screens */
+}
+
+.wishlist-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.wishlist-item span {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+  min-width: 120px; /* ✅ prevents text from squishing too much */
+}
+
+.wishlist-item button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  white-space: nowrap; /* ✅ button text won’t break into two lines */
+}
+
+.wishlist-item button:hover {
+  background: #e64a19;
+}
+
+/* ✅ Responsive - Mobile View */
+@media (max-width: 600px) {
+  .wishlist-item {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 10px;
+  }
+
+  .wishlist-item img {
+    width: 100%;       /* ✅ full width image on mobile */
+    height: auto;
+    max-height: 200px; /* ✅ avoids oversized tall images */
+    margin-bottom: 8px;
+  }
+
+  .wishlist-item span {
+    font-size: 14px;
+  }
+
+  .wishlist-item button {
+    align-self: stretch;  /* ✅ button takes full width on mobile */
+    text-align: center;
+    padding: 10px;
+  }
+}
+

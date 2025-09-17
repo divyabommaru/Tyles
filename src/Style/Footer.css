@@ -1,0 +1,149 @@
+/* Footer General Styling */
+.pre-footer {
+  background: #2c2c2c;
+  color: #ccc;
+  padding: 30px 20px 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* Callback Section */
+.callback-form {
+  background: #3a3a3a;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.callback-title {
+  color: #ff5722;
+  font-weight: bold;
+  font-size: 18px;
+  text-transform: none;
+  margin-right: 10px;
+}
+
+.callback-form input {
+  padding: 12px 14px;
+  border: none;
+  outline: none;
+  border-radius: 0;
+  min-width: 200px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+}
+
+.callback-form button {
+  background: #ff5722;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 0;
+  transition: background 0.3s;
+}
+
+.callback-form button:hover {
+  background: #e64a19;
+}
+
+/* Footer Columns */
+/* Footer Columns */
+/* Footer Columns */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  gap: 40px;
+  margin-top: 40px;
+  align-items: start; /* Align all content to the top */
+  text-align: left;   /* Force left alignment inside columns */
+}
+
+.footer-col {
+  color: #aaa;
+}
+
+.footer-col h2 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-col p,
+.footer-col address {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #aaa;
+  margin: 0 0 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #00aaff;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ff5722;
+}
+
+/* Contact details look neat */
+.footer-col address,
+.footer-col p {
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Bottom Footer */
+.footer {
+  background: #1a1a1a;
+  padding: 15px 20px;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+}
+
+/* Footer Grid */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr; /* stack columns */
+  }
+
+  .callback-form {
+    flex-direction: column;
+  }
+
+  .callback-form input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}

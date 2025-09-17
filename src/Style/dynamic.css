@@ -1,0 +1,146 @@
+.tiles-grid {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+  margin: 20px;
+  margin-top: 90px; /* Keep this if needed for navbar spacing */
+  margin-left: -250px;
+}
+
+/* Sidebar filters */
+.filters {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  height: auto;
+}
+
+.filters h3 {
+  margin-bottom: 15px;
+}
+
+.category-tabs button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-tabs button.active {
+  background: #ff6600;
+  color: #fff;
+  border-color: #ff6600;
+}
+
+/* Products */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.product-card {
+  flex: 1 1 calc(50% - 20px);
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* FAQ Section */
+.faq-section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.faq-section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.faq-item {
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #eee;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.faq-item.active {
+  border-left: 3px solid #ff6600;
+  background: #fff7f2;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.faq-answer {
+  margin-top: 8px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* ✅ Mobile Styles */
+@media (max-width: 768px) {
+  .tiles-grid {
+    grid-template-columns: 1fr;
+    margin: 10px; /* remove negative margins */
+  }
+
+  /* Hide filters sidebar by default */
+  .filters {
+    display: none;
+    margin-bottom: 15px;
+  }
+
+  /* Show filters when active (JS will toggle this) */
+  .filters.active {
+    display: block;
+  }
+
+  /* Product cards full width */
+  .product-card {
+    flex: 1 1 100%;
+  }
+
+  /* Add a button to toggle filter sidebar */
+  .filter-toggle-btn {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    background: #ff6600;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+/* Desktop only */
+@media (min-width: 769px) {
+  .filter-toggle-btn {
+    display: none;
+  }
+}

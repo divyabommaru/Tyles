@@ -1,0 +1,91 @@
+.all-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: flex-start !important;  /* force left align */
+  align-items: flex-start !important;      /* make rows align top */
+  margin: 0 !important;                    /* reset any margins */
+  width: 100% !important;     
+}
+
+/* Each tile card */
+.tile-card {
+  flex: 1 1 calc(25% - 20px);
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.tiles-grid {
+  display: flex;
+}
+.tile-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Tile image */
+.tile-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.tile-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.tile-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  max-height: 4.5em;   /* around 3 lines */
+  overflow: hidden;
+  position: relative;
+  transition: max-height 0.3s ease;
+}
+
+/* Expanded description (show half page dynamically) */
+.tile-description.expanded {
+  max-height: 50vh; /* half of viewport height */
+  overflow-y: auto; /* scroll if content exceeds half page */
+}
+
+/* Read More button */
+.read-more-btn {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #0077cc;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.read-more-btn:hover {
+  color: #005fa3;
+}
+
+/* ✅ Mobile fix: apply only below 900px */
+@media (max-width: 900px) {
+  .tile-card {
+    flex: 1 1 calc(100% - 20px); /* Full width on mobile */
+  }
+
+  .tile-card h3 {
+    font-size: 16px;
+  }
+
+  .tile-description {
+    font-size: 13px;
+  }
+}
